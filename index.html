@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clínica Life - Cuidados médicos especializados com equipe qualificada. Consultas, exames e tratamentos personalizados em São Paulo.">
+    <meta name="keywords" content="clínica médica, consultas médicas, exames, cardiologia, dermatologia, pediatria, medicina preventiva, São Paulo">
+    <meta name="author" content="Clínica Saúde Premium">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Clínica Life - Cuidados Médicos Especializados">
+    <meta property="og:description" content="Descubra o equilíbrio perfeito entre tecnologia e cuidado humano. Especialistas qualificados para sua saúde e bem-estar.">
+    <meta property="og:image" content="./assets/images/og-image.jpg">
+    <meta property="og:url" content="https://clinicalife.com.br">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Clínica Life - Cuidados Médicos Especializados">
+    <meta name="twitter:description" content="Descubra o equilíbrio perfeito entre tecnologia e cuidado humano.">
+    <meta name="twitter:image" content="./assets/images/twitter-card.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/apple-touch-icon.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    
+    <title>Clínica Life - Descubra o Equilíbrio Perfeito</title>
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalOrganization",
+        "name": "Clínica Life",
+        "description": "Clínica médica especializada em cuidados de saúde com equipe qualificada",
+        "url": "https://clinicalife.com.br",
+        "telephone": "+55-11-3333-4444",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Av. Paulista, 1000",
+            "addressLocality": "São Paulo",
+            "addressRegion": "SP",
+            "postalCode": "01310-100",
+            "addressCountry": "BR"
+        },
+        "openingHours": "Mo-Fr 08:00-18:00, Sa 08:00-12:00",
+        "medicalSpecialty": ["Cardiologia", "Dermatologia", "Pediatria", "Clínica Geral", "Medicina Preventiva", "Ginecologia"]
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <img src="./assets/images/logo.svg" alt="Clínica Life" class="logo">
+                </div>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#inicio" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#especialidades" class="nav-link">Especialidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#sobre" class="nav-link">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#equipe" class="nav-link">Equipe</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contato" class="nav-link">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#agendamento" class="nav-link btn btn-primary">Agendar Consulta</a>
+                    </li>
+                </ul>
+                
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="nav-menu-overlay" id="nav-menu-overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-background">
+            <img src="./assets/images/Whisk_baf55ed6bd.jpg" alt="Equipe médica profissional" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Descubra o
+                        <span class="highlight">Equilíbrio Perfeito</span>
+                    </h1>
+                    
+                    <!-- Trust Indicators - Moved closer to title -->
+                    <div class="trust-indicators-inline" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="trust-grid-inline">
+                            <div class="trust-item-inline">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>100% Seguro</span>
+                            </div>
+                            <div class="trust-item-inline">
+                                <i class="fas fa-certificate"></i>
+                                <span>Certificado CRM</span>
+                            </div>
+                            <div class="trust-item-inline">
+                                <i class="fas fa-clock"></i>
+                                <span>Atendimento 24h</span>
+                            </div>
+                            <div class="trust-item-inline">
+                                <i class="fas fa-star"></i>
+                                <span>5 Estrelas</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="hero-subtitle">
+                        Entre tecnologia avançada e cuidado humano especializado.
+                        Sua saúde merece o melhor tratamento com nossa equipe de especialistas.
+                    </p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Anos de Experiência</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-label">Pacientes Atendidos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Especialidades</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-cta">
+                        <a href="#agendamento" class="btn btn-primary btn-large">
+                            <i class="fas fa-calendar-plus"></i>
+                            Agendar Consulta
+                        </a>
+                        <a href="#sobre" class="btn btn-outline btn-large">
+                            <i class="fas fa-play"></i>
+                            Conhecer Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Specialties Section -->
+    <section class="services" id="especialidades">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Especialidades</h2>
+                <p class="section-subtitle">
+                    Oferecemos uma ampla gama de especialidades médicas com profissionais altamente qualificados
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="service-title">Cardiologia</h3>
+                    <p class="service-description">
+                        Diagnóstico e tratamento de doenças cardiovasculares com tecnologia de ponta
+                    </p>
+                    <a href="#" class="service-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 class="service-title">Dermatologia</h3>
+                    <p class="service-description">
+                        Cuidados especializados para a saúde da sua pele com tratamentos modernos
+                    </p>
+                    <a href="#" class="service-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3 class="service-title">Pediatria</h3>
+                    <p class="service-description">
+                        Atendimento especializado para crianças e adolescentes em ambiente acolhedor
+                    </p>
+                    <a href="#" class="service-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3 class="service-title">Clínica Geral</h3>
+                    <p class="service-description">
+                        Atendimento médico geral para toda a família com foco na prevenção
+                    </p>
+                    <a href="#" class="service-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="service-title">Neurologia</h3>
+                    <p class="service-description">
+                        Diagnóstico e tratamento de distúrbios do sistema nervoso
+                    </p>
+                    <a href="#" class="service-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-female"></i>
+                    </div>
+                    <h3 class="service-title">Ginecologia</h3>
+                    <p class="service-description">
+                        Cuidados especializados para a saúde da mulher em todas as fases da vida
+                    </p>
+                    <a href="#" class="service-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="section-header">
+                        <h2 class="section-title">Excelência em Saúde</h2>
+                        <p class="section-subtitle">
+                            Combinamos tradição médica com inovação tecnológica para oferecer o melhor atendimento
+                        </p>
+                    </div>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="feature-content">
+                                <h4>Tecnologia Avançada</h4>
+                                <p>Equipamentos modernos e sistemas integrados para diagnósticos precisos</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="feature-content">
+                                <h4>Equipe Especializada</h4>
+                                <p>Profissionais com formação internacional e experiência comprovada</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="feature-content">
+                                <h4>Atendimento Humanizado</h4>
+                                <p>Cuidado personalizado com foco no bem-estar e conforto do paciente</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cta">
+                        <a href="#contato" class="btn btn-primary">Conhecer Nossa Estrutura</a>
+                    </div>
+                </div>
+                
+                <div class="about-image-container" data-aos="fade-left">
+                    <div class="about-image">
+                        <picture>
+                            <source media="(max-width: 768px)" srcset="./assets/images/Whisk_17b10db77d.jpg">
+                            <source media="(max-width: 1024px)" srcset="./assets/images/Whisk_17b10db77d.jpg">
+                            <img src="./assets/images/Whisk_17b10db77d.jpg" alt="Dr. Especialista - Diretor Médico da Clínica Saúde Premium" loading="lazy">
+                        </picture>
+                        <div class="image-badge">
+                            <span class="badge-text">15+ Anos</span>
+                            <span class="badge-subtext">Experiência</span>
+                        </div>
+                    </div>
+                    <div class="image-decorations">
+                        <div class="decoration-circle decoration-1"></div>
+                        <div class="decoration-circle decoration-2"></div>
+                        <div class="decoration-circle decoration-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Nossa Estrutura</h2>
+                <p class="section-subtitle">
+                    Instalações modernas projetadas para seu conforto e segurança
+                </p>
+            </div>
+            
+            <div class="facilities-gallery" data-aos="fade-up" data-aos-delay="200">
+                <div class="facility-item">
+                    <img src="./assets/images/Whisk_dc84cb5e62.jpg" alt="Recepção moderna" loading="lazy">
+                    <div class="facility-overlay">
+                        <h4>Recepção Acolhedora</h4>
+                    </div>
+                </div>
+                <div class="facility-item">
+                    <img src="./assets/images/Whisk_b3571d435a.jpg" alt="Consultório equipado" loading="lazy">
+                    <div class="facility-overlay">
+                        <h4>Consultórios Modernos</h4>
+                    </div>
+                </div>
+                <div class="facility-item">
+                    <img src="./assets/images/Whisk_e685738823.jpg" alt="Laboratório avançado" loading="lazy">
+                    <div class="facility-overlay">
+                        <h4>Laboratório Completo</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="equipe">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Nossa Equipe</h2>
+                <p class="section-subtitle">
+                    Conheça os profissionais dedicados ao seu cuidado e bem-estar
+                </p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image">
+                        <img src="./assets/images/Whisk_b68ab15de9.jpg" alt="Dra. Isabella Mendoza - Cardiologista">
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Dra. Isabella Mendoza</h4>
+                        <p class="team-specialty">Cardiologista</p>
+                        <p class="team-description">Especialista em cardiologia intervencionista com 12 anos de experiência</p>
+                        <div class="team-credentials">
+                            <span class="credential">CRM 123456</span>
+                            <span class="credential">Título de Especialista SBC</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-image">
+                        <img src="./assets/images/Whisk_17b10db77d.jpg" alt="Dr. Rafael Almeida - Dermatologista">
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Dr. Rafael Almeida</h4>
+                        <p class="team-specialty">Dermatologista</p>
+                        <p class="team-description">Especialista em dermatologia clínica e cirúrgica, membro da SBD</p>
+                        <div class="team-credentials">
+                            <span class="credential">CRM 789012</span>
+                            <span class="credential">Membro SBD</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-image">
+                        <img src="./assets/images/Whisk_32da77bfd9.jpg" alt="Dra. Camila Fernandes - Pediatra">
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Dra. Camila Fernandes</h4>
+                        <p class="team-specialty">Pediatra</p>
+                        <p class="team-description">Especialista em pediatria com foco em desenvolvimento infantil</p>
+                        <div class="team-credentials">
+                            <span class="credential">CRM 345678</span>
+                            <span class="credential">Título SBP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="team-image">
+                        <img src="./assets/images/Whisk_b09ef63a5f.jpg" alt="Dr. Gustavo Ribeiro - Neurologista">
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Dr. Gustavo Ribeiro</h4>
+                        <p class="team-specialty">Neurologista</p>
+                        <p class="team-description">Especialista em neurologia clínica e doenças neurodegenerativas</p>
+                        <div class="team-credentials">
+                            <span class="credential">CRM 901234</span>
+                            <span class="credential">PhD Neurociências</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">O Que Dizem Nossos Pacientes</h2>
+                <p class="section-subtitle">
+                    Depoimentos reais de quem confia em nosso trabalho
+                </p>
+            </div>
+            
+            <div class="testimonials-slider" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Excelente atendimento! A Dra. Isabella foi muito atenciosa e o diagnóstico foi preciso. 
+                            Recomendo a clínica para toda a família."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="./assets/images/Whisk_1ccb85f5b4.jpg" alt="Eduardo Henrique">
+                            <div class="author-info">
+                                <h5>Eduardo Henrique</h5>
+                                <span>Paciente há 3 anos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Estrutura moderna e profissionais altamente qualificados. 
+                            O atendimento é humanizado e sempre pontuais nos horários."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="./assets/images/Whisk_8aa0491ed3.jpg" alt="Beatriz Cavalcanti">
+                            <div class="author-info">
+                                <h5>Beatriz Cavalcanti</h5>
+                                <span>Paciente há 2 anos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Minha filha se sente muito confortável com a Dra. Camila. 
+                            O ambiente é acolhedor e o atendimento é excepcional."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="./assets/images/Whisk_cc65487d20.jpg" alt="Leticia Monteiro">
+                            <div class="author-info">
+                                <h5>Leticia Monteiro</h5>
+                                <span>Mãe de paciente</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-controls">
+                <button class="testimonial-prev" aria-label="Depoimento anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="testimonial-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+                <button class="testimonial-next" aria-label="Próximo depoimento">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contato">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="section-header">
+                        <h2 class="section-title">Entre em Contato</h2>
+                        <p class="section-subtitle">
+                            Estamos prontos para atendê-lo. Agende sua consulta ou tire suas dúvidas.
+                        </p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Endereço</h4>
+                                <p>Av. Paulista, 1000<br>Bela Vista, São Paulo - SP<br>CEP: 01310-100</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Telefone</h4>
+                                <p>(11) 3333-4444<br>(11) 99999-8888</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>E-mail</h4>
+                                <p>contato@clinicalife.com.br<br>agendamento@clinicalife.com.br</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horário de Funcionamento</h4>
+                                <p>Segunda a Sexta: 08:00 às 18:00<br>Sábado: 08:00 às 12:00<br>Plantão 24h disponível</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h4>Siga-nos nas Redes Sociais</h4>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form" id="agendamento">
+                        <h3>Agende sua Consulta</h3>
+                        
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone *</label>
+                                <input type="tel" id="telefone" name="telefone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="especialidade">Especialidade</label>
+                                <select id="especialidade" name="especialidade">
+                                    <option value="">Selecione uma especialidade</option>
+                                    <option value="cardiologia">Cardiologia</option>
+                                    <option value="dermatologia">Dermatologia</option>
+                                    <option value="pediatria">Pediatria</option>
+                                    <option value="clinica-geral">Clínica Geral</option>
+                                    <option value="neurologia">Neurologia</option>
+                                    <option value="ginecologia">Ginecologia</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="data-preferencia">Data de Preferência</label>
+                                <input type="date" id="data-preferencia" name="data-preferencia">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="convenio">Convênio</label>
+                            <select id="convenio" name="convenio">
+                                <option value="">Selecione seu convênio</option>
+                                <option value="particular">Particular</option>
+                                <option value="unimed">Unimed</option>
+                                <option value="bradesco">Bradesco Saúde</option>
+                                <option value="sulamerica">SulAmérica</option>
+                                <option value="amil">Amil</option>
+                                <option value="outros">Outros</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva brevemente o motivo da consulta ou dúvidas"></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="termos" name="termos" required>
+                            <label for="termos">Aceito os <a href="#">termos de uso</a> e <a href="#">política de privacidade</a> *</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large btn-full">
+                            <i class="fas fa-calendar-check"></i>
+                            Enviar Solicitação
+                        </button>
+                        
+                        <p class="form-note">
+                            * Campos obrigatórios. Entraremos em contato em até 2 horas úteis.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197278338705!2d-46.661662684578264!3d-23.561414967748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%201000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt!2sbr!4v1630000000000!5m2!1spt!2sbr" 
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Localização da Clínica Life">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="./assets/images/logo-white.svg" alt="Clínica Life" class="footer-logo">
+                    </div>
+                    <p class="footer-description">
+                        Excelência em cuidados médicos com tecnologia avançada e atendimento humanizado. 
+                        Sua saúde é nossa prioridade.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Especialidades</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Cardiologia</a></li>
+                        <li><a href="#">Dermatologia</a></li>
+                        <li><a href="#">Pediatria</a></li>
+                        <li><a href="#">Clínica Geral</a></li>
+                        <li><a href="#">Neurologia</a></li>
+                        <li><a href="#">Ginecologia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Nossa Equipe</a></li>
+                        <li><a href="#">Convênios</a></li>
+                        <li><a href="#">Exames</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Av. Paulista, 1000<br>São Paulo - SP</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>(11) 3333-4444</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>contato@clinicalife.com.br</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Seg-Sex: 08:00-18:00<br>Sáb: 08:00-12:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Clínica Life. Todos os direitos reservados.</p>
+                    <div class="footer-legal">
+                        <a href="#">Política de Privacidade</a>
+                        <a href="#">Termos de Uso</a>
+                        <a href="#">LGPD</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float" id="whatsapp-float">
+        <a href="https://wa.me/5511999998888?text=Olá! Gostaria de agendar uma consulta na Clínica Life." 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           aria-label="Agendar via WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
