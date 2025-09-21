@@ -1,4 +1,4 @@
-# Healthcare Clinic Landing Page Template
+# Template para Landing Page de Clinica de Saúde
 
 Uma landing page profissional e moderna para clínicas de saúde, desenvolvida com foco em conversão, SEO e experiência do usuário.
 
@@ -243,4 +243,5 @@ Personalizações e adaptações são encorajadas para melhor atender cada negó
 
 ---
 
-**🏥 Clínica Saúde Premium** - *Descubra o Equilíbrio Perfeito entre Tecnologia e Cuidado Humano*
+
+**🏥 Clínica Life** - *Descubra o Equilíbrio Perfeito entre Tecnologia e Cuidado Humano*
